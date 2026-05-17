@@ -1,0 +1,4 @@
+flask
+pillow
+piexif
+gunicorn

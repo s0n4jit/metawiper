@@ -1,0 +1,46 @@
+# === MetaWiper Git Ignore ===
+
+# Python Byte-compiled / Optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS / System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Flask / Application
+instance/
+.env
+.flaskenv
+*.db
+*.sqlite
+
+# Project Specific
+.cache/
+.streamlit/
