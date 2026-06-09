@@ -29,7 +29,7 @@ MetaWiper is a modern, high-end web application designed to view and shred hidde
 
 ## � Live Demo
 
-🌐 [metawiper.projects.sonajit.in](https://metawiper.projects.sonajit.in)
+🌐 [metawiper.up.railway.app](https://metawiper.up.railway.app/)
 
 ---
 
